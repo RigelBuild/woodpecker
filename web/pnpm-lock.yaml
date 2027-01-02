@@ -251,7 +251,7 @@ importers:
         version: 4.5.1(eslint@10.17.0(jiti@2.7.0))(jsonc-eslint-parser@3.3.2)(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0)))(yaml-eslint-parser@2.1.0)
       '@intlify/unplugin-vue-i18n':
         specifier: ^11.0.7
-        version: 11.3.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))
+        version: 11.3.1(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))
       '@tailwindcss/typography':
         specifier: ^0.5.19
         version: 0.5.20(tailwindcss@4.3.5)
@@ -798,8 +798,8 @@ packages:
       prettier-plugin-ember-template-tag:
         optional: true
 
-  '@intlify/bundle-utils@11.3.0':
-    resolution: {integrity: sha512-8Mp1HEhPh7y9ua20lHHb468VpQWEv7g1ZIYrHOLHjAyibkyEA9oMrHbJsx7SYQsd5fSQZcurlHfS20dDmfa+SQ==}
+  '@intlify/bundle-utils@11.3.1':
+    resolution: {integrity: sha512-k59KShP4D1jFoiiZHC02yRUSVWvgSDYgGC0rqss7dBy840/9aM8wD8/NY2sjQJcMqHmUKlwegS+zKulFaMAwbg==}
     engines: {node: '>= 22.13'}
     peerDependencies:
       petite-vue-i18n: '*'
@@ -851,8 +851,8 @@ packages:
     resolution: {integrity: sha512-zWOW3tHZQii6RnE6RDlN2ZXE7f2Z9GDP2+BpSE7KMYS2D1gHtXBEWQRt+5v9aNhFNhBoFyLGP4EnMH1hzhVxoQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/unplugin-vue-i18n@11.3.0':
-    resolution: {integrity: sha512-LnLeOueAmCmSiFF0e+Rw68HbcFSfIaVNK3f48yrvTeciPB0u/D4If3E9oEvXMAOnL7ROW4GhMlVGeRR/wTA35A==}
+  '@intlify/unplugin-vue-i18n@11.3.1':
+    resolution: {integrity: sha512-rpWMKAT8KwHXHfIHaBAzhUJJ0LYq4kUpJmRDYALvDPDFjIs8/hdfK4y8WP8DmNAZzgekoWG+cWvDBAqzli/nSA==}
     engines: {node: '>= 22.13'}
     peerDependencies:
       petite-vue-i18n: '*'
@@ -3789,10 +3789,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@intlify/bundle-utils@11.3.0(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))':
+  '@intlify/bundle-utils@11.3.1(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))':
     dependencies:
-      '@intlify/message-compiler': 11.6.0
-      '@intlify/shared': 11.6.0
+      '@intlify/message-compiler': 11.7.3
+      '@intlify/shared': 11.7.3
       acorn: 8.19.2
       esbuild: 0.28.2
       jsonc-eslint-parser: 3.3.2
@@ -3861,11 +3861,11 @@ snapshots:
 
   '@intlify/shared@11.7.3': {}
 
-  '@intlify/unplugin-vue-i18n@11.3.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))':
+  '@intlify/unplugin-vue-i18n@11.3.1(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))':
     dependencies:
-      '@intlify/bundle-utils': 11.3.0(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))
-      '@intlify/shared': 11.6.0
-      '@intlify/vue-i18n-extensions': 9.1.0(@intlify/shared@11.6.0)(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))
+      '@intlify/bundle-utils': 11.3.1(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))
+      '@intlify/shared': 11.7.3
+      '@intlify/vue-i18n-extensions': 9.1.0(@intlify/shared@11.7.3)(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))
       '@rollup/pluginutils': 5.6.1
       debug: 4.4.3
       pathe: 2.0.3
@@ -3888,12 +3888,12 @@ snapshots:
       - unloader
       - webpack
 
-  '@intlify/vue-i18n-extensions@9.1.0(@intlify/shared@11.6.0)(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))':
+  '@intlify/vue-i18n-extensions@9.1.0(@intlify/shared@11.7.3)(vue-i18n@11.7.3(vue@3.5.49(typescript@6.0.3)))(vue@3.5.49(typescript@6.0.3))':
     dependencies:
       '@babel/parser': 7.29.21
-      '@vue/compiler-dom': 3.5.48
+      '@vue/compiler-dom': 3.5.49
     optionalDependencies:
-      '@intlify/shared': 11.6.0
+      '@intlify/shared': 11.7.3
       vue: 3.5.49(typescript@6.0.3)
       vue-i18n: 11.7.3(vue@3.5.49(typescript@6.0.3))
 
